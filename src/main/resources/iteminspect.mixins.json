@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.iteminspect.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["HandRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

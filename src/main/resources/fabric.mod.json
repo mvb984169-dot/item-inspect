@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "iteminspect",
+  "version": "${version}",
+  "name": "Item Inspect",
+  "description": "Press R to inspect whatever you're holding.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.iteminspect.Inspect"] },
+  "mixins": ["iteminspect.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
